@@ -1,0 +1,88 @@
+class DummyLawyers {
+  static final List<Map<String, dynamic>> lawyers = [
+    {
+      'id': '1',
+      'name': 'Advocate Sarah Khan',
+      'expertise': 'Criminal Law',
+      'rating': 4.8,
+      'cases': 150,
+      'experience': '12 years',
+      'image': 'https://i.pravatar.cc/150?img=1',
+      'description':
+          'Specialized in criminal defense with extensive courtroom experience. Successfully defended over 150 cases with a 90% success rate.',
+      'education': 'LLB from Punjab University, LLM from London School of Economics',
+      'fee': 'PKR 15,000 per consultation',
+      'availability': 'Mon-Fri, 9AM-5PM',
+    },
+    {
+      'id': '2',
+      'name': 'Barrister Ahmed Ali',
+      'expertise': 'Corporate Law',
+      'rating': 4.9,
+      'cases': 200,
+      'experience': '15 years',
+      'image': 'https://i.pravatar.cc/150?img=12',
+      'description':
+          'Expert in corporate law, mergers & acquisitions, and business contracts. Advises Fortune 500 companies.',
+      'education': 'LLB from IBA Karachi, Bar-at-Law from Lincoln\'s Inn',
+      'fee': 'PKR 25,000 per consultation',
+      'availability': 'By appointment only',
+    },
+    {
+      'id': '3',
+      'name': 'Advocate Fatima Malik',
+      'expertise': 'Family Law',
+      'rating': 4.7,
+      'cases': 180,
+      'experience': '10 years',
+      'image': 'https://i.pravatar.cc/150?img=5',
+      'description':
+          'Compassionate family law expert handling divorce, custody, and inheritance cases with sensitivity.',
+      'education': 'LLB from LUMS, Diploma in Family Mediation',
+      'fee': 'PKR 12,000 per consultation',
+      'availability': 'Mon-Sat, 10AM-6PM',
+    },
+    {
+      'id': '4',
+      'name': 'Advocate Zain Abbas',
+      'expertise': 'Civil Law',
+      'rating': 4.6,
+      'cases': 120,
+      'experience': '8 years',
+      'image': 'https://i.pravatar.cc/150?img=14',
+      'description':
+          'Skilled in property disputes, contract litigation, and civil rights cases.',
+      'education': 'LLB from University of Karachi',
+      'fee': 'PKR 10,000 per consultation',
+      'availability': 'Mon-Fri, 9AM-4PM',
+    },
+    {
+      'id': '5',
+      'name': 'Barrister Maria Siddiqui',
+      'expertise': 'Constitutional Law',
+      'rating': 5.0,
+      'cases': 95,
+      'experience': '14 years',
+      'image': 'https://i.pravatar.cc/150?img=9',
+      'description':
+          'Constitutional law expert with Supreme Court experience. Champion of human rights.',
+      'education': 'LLB from LSE, LLM from Harvard Law School',
+      'fee': 'PKR 30,000 per consultation',
+      'availability': 'By appointment only',
+    },
+    {
+      'id': '6',
+      'name': 'Advocate Hassan Raza',
+      'expertise': 'Tax Law',
+      'rating': 4.5,
+      'cases': 110,
+      'experience': '9 years',
+      'image': 'https://i.pravatar.cc/150?img=13',
+      'description':
+          'Tax law specialist helping businesses and individuals with FBR matters and compliance.',
+      'education': 'LLB from IBA, MSc in Taxation',
+      'fee': 'PKR 18,000 per consultation',
+      'availability': 'Mon-Sat, 11AM-7PM',
+    },
+  ];
+}
